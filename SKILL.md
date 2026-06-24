@@ -35,4 +35,11 @@ When the user asks for prompts rather than files, return the template from `refe
 
 ## Examples
 
-Use `assets/examples/customer-service-phone.svg` and `assets/examples/strategy-lawn-block.svg` as local density/style references. Do not copy their exact composition unless the user requests a close variant.
+Use these local examples for density, perspective, stroke weight, color blocking, and grouping conventions. Do not copy their exact composition unless the user requests a close variant.
+
+- `assets/examples/customer-service-phone.svg`
+- `assets/examples/strategy-lawn-block.svg`
+- `examples/customer-service-phone.svg`
+- `examples/strategy-lawn-block.svg`
+- `examples/data-governance-machine.svg`
+- `examples/ai-agent-workbench.svg`

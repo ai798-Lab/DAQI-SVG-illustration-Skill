@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Data governance sorting machine SVG illustration</title>
+  <desc id="desc">A spacious editorial SVG illustration with a giant sorting machine, tiny people, paper tiles, and hard comic shadows.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f8f6ef}.ink{stroke:#050506;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{stroke-width:2.4}.shadow{fill:#050506}.green{fill:#18c06b}.green-dark{fill:#118e62}.blue{fill:#7896c8}.blue-dark{fill:#4f6fa8}.yellow{fill:#f6d84b}.red{fill:#e32663}.paper{fill:#fff8df}.metal{fill:#cfd8db}.skin{fill:#ee8fa5}.dark{fill:#25232d}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="900"/>
+  <g id="shadow-layer">
+    <path class="shadow" d="M282 646C390 584 676 496 905 478 1048 468 1205 514 1266 570 1304 604 1282 636 1202 652L563 790C445 816 294 744 260 690 248 671 254 660 282 646Z"/>
+    <ellipse class="shadow" cx="1035" cy="734" rx="112" ry="28" transform="rotate(-8 1035 734)"/>
+    <ellipse class="shadow" cx="418" cy="728" rx="94" ry="26" transform="rotate(-7 418 728)"/>
+  </g>
+  <g id="sorting-machine">
+    <path class="ink blue-dark" d="M388 360 872 250 1210 376 717 520Z"/>
+    <path class="ink blue" d="M388 360 717 520 714 708 384 566Z"/>
+    <path class="ink green" d="M717 520 1210 376 1208 560 714 708Z"/>
+    <path class="ink metal" d="M508 414 852 328 1066 404 718 504Z"/>
+    <path class="ink paper" d="M600 396 776 354 882 392 706 438Z"/>
+    <path class="ink yellow" d="M820 340 1002 388 966 428 784 378Z"/>
+    <path class="ink red" d="M450 502 594 560 592 646 448 584Z"/>
+    <path class="ink green-dark" d="M722 562 1132 440 1130 492 720 618Z"/>
+    <g id="drawers" class="ink">
+      <path class="paper" d="M808 566 900 538 900 584 808 612Z"/>
+      <path class="paper" d="M928 532 1020 504 1020 550 928 578Z"/>
+      <path class="paper" d="M1048 498 1140 470 1140 516 1048 544Z"/>
+      <path class="yellow" d="M806 636 880 614 880 650 806 672Z"/>
+      <path class="paper" d="M904 606 978 584 978 620 904 642Z"/>
+      <path class="paper" d="M1002 576 1076 554 1076 590 1002 612Z"/>
+    </g>
+    <g id="input-papers" class="ink">
+      <path class="paper" d="M250 422 360 390 444 428 334 464Z"/>
+      <path class="paper" d="M276 472 386 440 470 478 360 514Z"/>
+      <path class="paper" d="M304 522 414 490 498 528 388 564Z"/>
+      <path class="green" d="M360 388 448 360 520 392 430 422Z"/>
+    </g>
+    <g id="detail-marks" fill="#050506">
+      <circle cx="625" cy="472" r="2.5"/><circle cx="650" cy="484" r="2.5"/><circle cx="675" cy="496" r="2.5"/>
+      <circle cx="704" cy="468" r="2.5"/><circle cx="730" cy="480" r="2.5"/><circle cx="756" cy="492" r="2.5"/>
+      <circle cx="785" cy="462" r="2.5"/><circle cx="812" cy="474" r="2.5"/><circle cx="839" cy="486" r="2.5"/>
+    </g>
+    <path class="ink thin" fill="none" stroke="#dce6f4" d="M446 548C512 584 606 624 681 646M790 400 842 414M918 432 970 446"/>
+  </g>
+  <g id="people-and-props">
+    <g id="person-left">
+      <path class="ink skin" d="M394 604C410 600 424 612 424 628 424 644 410 654 396 648 382 642 382 612 394 604Z"/>
+      <path class="ink paper" d="M376 654C398 638 430 646 444 672L426 716 374 708 356 676Z"/>
+      <path class="ink dark" d="M376 704 406 716 388 780 360 776Z"/>
+      <path class="ink dark" d="M420 714 448 706 468 764 442 776Z"/>
+      <path class="ink skin" d="M358 672 314 650 306 664 352 694Z"/>
+      <path class="ink yellow" d="M304 632 344 642 338 676 298 666Z"/>
+    </g>
+    <g id="person-right">
+      <path class="ink skin" d="M1058 616C1074 612 1088 624 1088 640 1088 656 1074 666 1060 660 1046 654 1046 624 1058 616Z"/>
+      <path class="ink green" d="M1032 664 1084 656 1114 708 1074 732 1038 710Z"/>
+      <path class="ink blue-dark" d="M1038 706 1076 724 1058 786 1028 780Z"/>
+      <path class="ink blue-dark" d="M1086 716 1116 704 1144 760 1118 776Z"/>
+      <path class="ink skin" d="M1038 674 996 686 1002 702 1046 696Z"/>
+      <path class="ink paper" d="M936 684 1008 664 1054 694 982 718Z"/>
+    </g>
+    <g id="floating-output" class="ink">
+      <path class="paper" d="M1230 520 1318 496 1372 528 1284 556Z"/>
+      <path class="yellow" d="M1262 584 1330 564 1372 590 1304 612Z"/>
+      <path class="green" d="M1186 620 1258 598 1304 626 1230 650Z"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Customer service phone SVG illustration</title>
+  <desc id="desc">A spacious editorial SVG illustration with a large blue service phone, tiny people, papers, and hard shadows.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f8f6ef}.ink{stroke:#050506;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{stroke-width:2.4}.shadow{fill:#050506}.phone{fill:#7896c8}.phone-dark{fill:#4f6fa8}.paper{fill:#fff8df}.yellow{fill:#f6d84b}.pink{fill:#ee8fa5}.blue{fill:#2d64b3}.white{fill:#f7f3df}.suit{fill:#c8d0d2}.skin{fill:#ee8fa5}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="900"/>
+  <g id="shadow-layer">
+    <path class="shadow" d="M432 600C520 540 760 430 920 392C1002 374 1118 410 1162 456C1178 474 1164 494 1122 506L642 684C568 712 450 685 414 640C404 626 408 616 432 600Z"/>
+    <ellipse class="shadow" cx="344" cy="678" rx="78" ry="24" transform="rotate(-7 344 678)"/>
+    <ellipse class="shadow" cx="1015" cy="680" rx="146" ry="32" transform="rotate(-8 1015 680)"/>
+  </g>
+  <g id="main-phone">
+    <path class="ink phone" d="M430 545 682 320C718 288 765 280 810 296L1140 407C1170 417 1180 442 1160 468L914 665C892 685 850 692 812 676L466 618C426 602 408 570 430 545Z"/>
+    <path class="ink phone-dark" d="M682 320C718 288 765 280 810 296L1140 407 1162 448 808 350 574 552 430 545Z"/>
+    <path class="ink phone" d="M574 552 808 350 1162 448 914 665C892 685 850 692 812 676L466 618Z"/>
+    <path class="ink phone-dark" d="M735 300 914 348 852 392C820 414 762 406 746 374 738 358 735 330 735 300Z"/>
+    <path class="ink yellow" d="M866 366 1082 424 1047 462 828 401Z"/>
+    <path class="ink thin" fill="none" stroke="#fff8bf" d="M891 390 913 383M997 421 1014 412M1032 431 1048 422"/>
+    <g id="keypad" class="ink">
+      <path class="white" d="M760 436 822 452 802 470 740 454Z"/><path class="white" d="M846 458 908 474 888 492 826 476Z"/><path class="white" d="M932 480 994 496 974 514 912 498Z"/>
+      <path class="white" d="M706 485 768 501 748 519 686 503Z"/><path class="white" d="M792 507 854 523 834 541 772 525Z"/><path class="white" d="M878 529 940 545 920 563 858 547Z"/><path class="white" d="M964 551 1026 567 1006 585 944 569Z"/>
+      <path class="white" d="M650 535 712 551 692 569 630 553Z"/><path class="white" d="M736 557 798 573 778 591 716 575Z"/><path class="white" d="M822 579 884 595 864 613 802 597Z"/><path class="white" d="M908 601 970 617 950 635 888 619Z"/>
+      <path class="yellow" d="M610 582 650 592 640 602 600 592Z"/><path class="yellow" d="M666 596 706 606 696 616 656 606Z"/><path class="yellow" d="M722 610 762 620 752 630 712 620Z"/>
+    </g>
+    <g id="speaker-dots" fill="#050506">
+      <circle cx="622" cy="404" r="2"/><circle cx="642" cy="410" r="2"/><circle cx="662" cy="416" r="2"/><circle cx="682" cy="422" r="2"/>
+      <circle cx="602" cy="424" r="2"/><circle cx="622" cy="430" r="2"/><circle cx="642" cy="436" r="2"/><circle cx="662" cy="442" r="2"/>
+      <circle cx="582" cy="444" r="2"/><circle cx="602" cy="450" r="2"/><circle cx="622" cy="456" r="2"/><circle cx="642" cy="462" r="2"/>
+    </g>
+    <path class="ink thin" fill="none" stroke="#d6e3f4" d="M566 592C620 614 695 634 766 644"/>
+  </g>
+  <g id="cord-and-handset">
+    <path class="ink" fill="none" d="M725 322C670 270 620 278 590 340 560 402 520 422 468 430 402 441 360 485 318 536"/>
+    <g class="ink white">
+      <ellipse cx="715" cy="304" rx="13" ry="24" transform="rotate(-32 715 304)"/><ellipse cx="690" cy="296" rx="13" ry="24" transform="rotate(-14 690 296)"/><ellipse cx="665" cy="300" rx="13" ry="24" transform="rotate(9 665 300)"/><ellipse cx="642" cy="315" rx="13" ry="24" transform="rotate(28 642 315)"/><ellipse cx="620" cy="342" rx="13" ry="24" transform="rotate(34 620 342)"/><ellipse cx="592" cy="372" rx="13" ry="24" transform="rotate(28 592 372)"/><ellipse cx="558" cy="400" rx="13" ry="24" transform="rotate(12 558 400)"/><ellipse cx="520" cy="418" rx="13" ry="24" transform="rotate(-8 520 418)"/><ellipse cx="480" cy="430" rx="13" ry="24" transform="rotate(-28 480 430)"/><ellipse cx="438" cy="444" rx="13" ry="24" transform="rotate(-52 438 444)"/><ellipse cx="400" cy="470" rx="13" ry="24" transform="rotate(-54 400 470)"/><ellipse cx="362" cy="504" rx="13" ry="24" transform="rotate(-40 362 504)"/>
+    </g>
+    <path class="ink phone" d="M165 672C138 558 178 448 262 356 296 319 354 318 378 348 398 374 382 408 348 440 298 487 270 574 288 650 301 705 270 747 216 742 190 739 173 713 165 672Z"/>
+    <path class="ink thin" fill="none" stroke="#d6e3f4" d="M206 526C220 470 248 420 290 376M202 660 236 662"/>
+  </g>
+  <g id="people-and-props">
+    <g id="standing-person">
+      <path class="ink skin" d="M342 540C358 538 370 550 368 566 366 580 354 588 340 582 328 577 326 560 333 548Z"/>
+      <path class="ink suit" d="M316 590 356 584 378 674 336 682 304 664Z"/>
+      <path class="ink white" d="M336 588 352 586 350 662 328 666Z"/><path class="ink yellow" d="M346 595 356 592 354 650 346 662 338 650Z"/>
+      <path class="ink" fill="#222" d="M314 662 338 680 324 742 300 738Z"/><path class="ink" fill="#222" d="M354 678 378 672 388 736 362 742Z"/>
+      <path class="ink skin" d="M310 608 270 590 262 602 306 628Z"/><path class="ink skin" d="M374 612 414 600 422 612 380 632Z"/>
+    </g>
+    <g id="seated-workers">
+      <path class="ink skin" d="M980 570C996 568 1008 580 1006 596 1004 610 990 618 978 610 968 604 968 584 980 570Z"/>
+      <path class="ink blue" d="M958 640 1012 642 1042 674 1012 694 982 674 948 692 920 674Z"/>
+      <path class="ink white" d="M956 612C980 596 1010 606 1024 632L1006 662 960 662 940 632Z"/>
+      <path class="ink pink" d="M1115 612C1146 604 1178 630 1184 662L1142 696 1088 674Z"/>
+      <path class="ink skin" d="M1122 584C1138 580 1150 592 1148 608 1146 622 1130 630 1118 620 1108 612 1110 592 1122 584Z"/>
+      <path class="ink paper" d="M912 704 1004 704 998 760 904 754Z"/><path class="ink paper" d="M1030 702 1092 748 1044 786 982 734Z"/><path class="ink yellow" d="M910 628 948 618 942 652 904 660Z"/>
+    </g>
+  </g>
+</svg>

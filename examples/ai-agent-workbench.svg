@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AI agent workbench SVG illustration</title>
+  <desc id="desc">A bold editorial SVG illustration with a giant workbench, small operators, a robotic arm, and colored task tiles.</desc>
+  <defs>
+    <style>
+      .bg{fill:#18c06b}.ink{stroke:#050506;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{stroke-width:2.4}.shadow{fill:#050506}.bench{fill:#7896c8}.bench-dark{fill:#4f6fa8}.screen{fill:#fff8df}.yellow{fill:#f6d84b}.red{fill:#e32663}.blue{fill:#2d64b3}.metal{fill:#cfd8db}.skin{fill:#ee8fa5}.white{fill:#f7f3df}.dark{fill:#25232d}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="900"/>
+  <g id="shadow-layer">
+    <path class="shadow" d="M306 666C442 594 785 474 1015 472 1154 472 1306 526 1350 586 1376 622 1342 652 1262 666L581 786C455 810 320 742 278 700 258 680 270 676 306 666Z"/>
+    <ellipse class="shadow" cx="1188" cy="706" rx="122" ry="32" transform="rotate(-6 1188 706)"/>
+    <ellipse class="shadow" cx="404" cy="722" rx="76" ry="22" transform="rotate(-7 404 722)"/>
+  </g>
+  <g id="agent-workbench">
+    <path class="ink bench-dark" d="M384 438 758 282 1194 398 806 594Z"/>
+    <path class="ink bench" d="M384 438 806 594 804 706 382 560Z"/>
+    <path class="ink bench-dark" d="M806 594 1194 398 1190 508 804 706Z"/>
+    <path class="ink screen" d="M510 438 760 340 1008 410 752 530Z"/>
+    <path class="ink yellow" d="M810 378 1018 430 960 474 752 420Z"/>
+    <g id="task-tiles" class="ink">
+      <path class="white" d="M528 500 598 524 562 548 492 522Z"/>
+      <path class="red" d="M620 532 690 556 654 580 584 554Z"/>
+      <path class="white" d="M712 564 782 588 746 612 676 586Z"/>
+      <path class="yellow" d="M846 548 934 506 1004 532 914 576Z"/>
+      <path class="white" d="M946 600 1034 556 1100 582 1012 628Z"/>
+    </g>
+    <g id="robot-arm">
+      <path class="ink metal" d="M1012 330C1048 294 1108 302 1128 344 1146 382 1118 424 1074 424 1034 424 1000 392 1002 354Z"/>
+      <circle class="ink yellow" cx="1066" cy="360" r="34"/>
+      <path class="ink metal" d="M1062 394 1028 476 1064 488 1100 408Z"/>
+      <path class="ink metal" d="M1032 472 948 526 972 558 1066 488Z"/>
+      <path class="ink dark" d="M924 524 976 546 958 578 908 554Z"/>
+      <path class="ink thin" fill="none" d="M1044 342 1090 360M1040 370 1090 388"/>
+    </g>
+    <g id="panel-dots" fill="#050506">
+      <circle cx="622" cy="424" r="2.5"/><circle cx="646" cy="414" r="2.5"/><circle cx="670" cy="404" r="2.5"/>
+      <circle cx="714" cy="454" r="2.5"/><circle cx="738" cy="444" r="2.5"/><circle cx="762" cy="434" r="2.5"/>
+      <circle cx="560" cy="560" r="2.5"/><circle cx="594" cy="572" r="2.5"/><circle cx="628" cy="584" r="2.5"/>
+    </g>
+    <path class="ink thin" fill="none" stroke="#dce6f4" d="M450 536C526 568 640 606 764 640M826 418 910 438M852 468 936 488"/>
+  </g>
+  <g id="people-and-props">
+    <g id="operator-left">
+      <path class="ink skin" d="M406 594C424 592 438 606 436 624 434 642 418 652 402 644 390 638 390 608 406 594Z"/>
+      <path class="ink white" d="M380 642C404 628 434 634 450 662L430 708 380 700 360 668Z"/>
+      <path class="ink dark" d="M382 696 412 710 392 776 364 770Z"/>
+      <path class="ink dark" d="M426 704 454 692 482 754 458 772Z"/>
+      <path class="ink skin" d="M360 666 320 640 310 654 354 688Z"/>
+      <path class="ink red" d="M304 620 344 630 338 666 298 654Z"/>
+    </g>
+    <g id="operator-right">
+      <path class="ink skin" d="M1180 584C1198 580 1214 594 1212 612 1210 630 1192 640 1178 630 1166 622 1168 592 1180 584Z"/>
+      <path class="ink red" d="M1152 632 1204 624 1232 676 1196 708 1154 688Z"/>
+      <path class="ink blue" d="M1156 686 1198 704 1178 772 1148 766Z"/>
+      <path class="ink blue" d="M1208 696 1236 676 1270 736 1248 758Z"/>
+      <path class="ink skin" d="M1160 642 1118 658 1124 674 1170 666Z"/>
+    </g>
+    <g id="floating-cards" class="ink">
+      <path class="screen" d="M276 342 382 316 446 350 340 380Z"/>
+      <path class="yellow" d="M310 402 394 380 446 408 362 432Z"/>
+      <path class="screen" d="M1214 292 1328 326 1272 366 1158 330Z"/>
+      <path class="red" d="M1296 438 1372 466 1328 498 1250 470Z"/>
+    </g>
+  </g>
+</svg>
