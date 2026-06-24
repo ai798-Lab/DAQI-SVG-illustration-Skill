@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Strategy lawn block SVG illustration</title>
+  <desc id="desc">A yellow editorial SVG illustration with a floating green slab and a small person pushing a planning machine.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5d447}.ink{stroke:#050506;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.thin{stroke-width:2}.shadow{fill:#050506}.grass{fill:#18c06b}.rim{fill:#188f70}.soil{fill:#989a97}.side{fill:#fff8df}.stone{fill:#cbd8e4}.red{fill:#e32663}.metal{fill:#cfd8db}.blue{fill:#2d64b3}.skin{fill:#ee8fa5}.shirt{fill:#fff8df}.yellow{fill:#f6d84b}
+    </style>
+  </defs>
+  <rect class="bg" width="1100" height="1100"/>
+  <g id="slab">
+    <path class="ink soil" d="M92 596 512 732 510 814 92 704Z"/>
+    <path class="ink side" d="M512 732 1018 548 1004 674 510 814Z"/>
+    <path class="ink grass" d="M90 590C170 556 260 506 348 458 430 414 470 382 548 394 648 408 742 432 830 476 900 512 954 532 1018 548L512 732Z"/>
+    <path class="ink rim" d="M90 590 512 732 512 748 92 608Z"/>
+    <path class="ink thin" fill="none" d="M178 584 244 560M306 636 370 612M662 628 728 604M814 560 866 544M512 732C674 668 842 604 1018 548"/>
+    <g class="ink">
+      <ellipse class="stone" cx="158" cy="668" rx="32" ry="14" transform="rotate(16 158 668)"/>
+      <ellipse class="stone" cx="252" cy="728" rx="22" ry="9" transform="rotate(18 252 728)"/>
+      <ellipse class="stone" cx="340" cy="742" rx="30" ry="13" transform="rotate(13 340 742)"/>
+      <ellipse class="stone" cx="430" cy="750" rx="30" ry="13" transform="rotate(12 430 750)"/>
+      <ellipse class="stone" cx="568" cy="786" rx="18" ry="9" transform="rotate(-23 568 786)"/>
+      <ellipse class="stone" cx="612" cy="744" rx="30" ry="13" transform="rotate(-23 612 744)"/>
+      <ellipse class="stone" cx="724" cy="696" rx="31" ry="13" transform="rotate(-23 724 696)"/>
+      <ellipse class="stone" cx="822" cy="638" rx="21" ry="9" transform="rotate(-22 822 638)"/>
+      <ellipse class="stone" cx="938" cy="596" rx="26" ry="10" transform="rotate(-22 938 596)"/>
+    </g>
+  </g>
+  <g id="machine">
+    <path class="shadow" d="M418 612C450 588 552 584 600 606 625 618 610 636 560 642 494 650 404 634 418 612Z"/>
+    <path class="ink red" d="M420 560C466 544 532 548 574 570 590 578 594 598 580 610 538 626 472 622 426 600 412 592 408 568 420 560Z"/>
+    <path class="ink metal" d="M472 516 536 526 548 566 466 562Z"/>
+    <path class="ink shirt" d="M482 532 526 538 528 558 478 556Z"/>
+    <path class="ink metal" d="M498 498 538 508 536 528 492 522Z"/>
+    <circle class="ink shadow" cx="432" cy="572" r="20"/><circle class="ink stone" cx="432" cy="572" r="8"/>
+    <circle class="ink shadow" cx="584" cy="566" r="17"/><circle class="ink stone" cx="584" cy="566" r="7"/>
+    <circle class="ink shadow" cx="508" cy="610" r="18"/><circle class="ink stone" cx="508" cy="610" r="7"/>
+    <path class="ink" fill="none" d="M538 512 624 368M576 538 664 382M624 368 688 384"/>
+  </g>
+  <g id="person">
+    <path class="ink skin" d="M650 258C670 255 684 270 682 290 680 310 664 322 646 318 632 314 624 300 626 284 628 270 638 260 650 258Z"/>
+    <path class="ink" fill="#43232d" d="M628 276C628 260 640 252 656 254 674 256 686 266 684 282 672 274 660 272 646 278Z"/>
+    <path class="ink shirt" d="M622 340C642 330 676 336 692 352 694 392 690 426 682 466L626 454C616 416 616 374 622 340Z"/>
+    <path class="ink thin" fill="none" stroke="#e32663" d="M628 352C648 360 670 364 690 364M624 374C646 382 670 386 692 386M622 396C644 404 668 408 690 408M626 438C644 446 664 450 682 450"/>
+    <path class="ink skin" d="M626 360 602 412 618 418 642 370Z"/><path class="ink skin" d="M690 364 684 420 700 422 706 372Z"/>
+    <path class="ink blue" d="M636 454 682 464 674 574 648 570 650 500 618 558 594 548Z"/>
+    <path class="ink yellow" d="M594 548 614 556 602 570 582 560Z"/><path class="ink yellow" d="M648 570 674 572 676 590 648 590Z"/>
+  </g>
+  <g id="small-details" fill="#050506">
+    <circle cx="452" cy="496" r="2"/><circle cx="458" cy="486" r="2"/><circle cx="468" cy="478" r="2"/><circle cx="500" cy="456" r="2"/>
+    <path class="ink thin" fill="none" d="M250 564 312 540M392 640 442 620M742 584 792 568"/>
+  </g>
+</svg>

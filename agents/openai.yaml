@@ -1,0 +1,8 @@
+interface:
+  display_name: "大气的插图风格 SVG 版本"
+  short_description: "生成可编辑的大气漫画感 SVG 插图"
+  brand_color: "#18C06B"
+  default_prompt: "Use $daqi-svg-illustration to create a 16:9 SVG illustration for a PPT slide about AI customer service."
+
+policy:
+  allow_implicit_invocation: true
